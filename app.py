@@ -931,10 +931,10 @@ th { color:var(--muted); background:#f8f9fc; }
   </div>
   <div id="error"></div>
   <section class="cards">
-   <div class="card"><small>Dataset rows</small><div class="value" id="rows">Ã¢â‚¬â€</div></div>
-   <div class="card"><small>Columns</small><div class="value" id="columns">Ã¢â‚¬â€</div></div>
-   <div class="card"><small>Data quality</small><div class="value" id="quality">Ã¢â‚¬â€</div></div>
-   <div class="card"><small>Mapped fields</small><div class="value" id="mapped">Ã¢â‚¬â€</div></div>
+   <div class="card"><small>Dataset rows</small><div class="value" id="rows">Loading...</div></div>
+   <div class="card"><small>Columns</small><div class="value" id="columns">Loading...</div></div>
+   <div class="card"><small>Data quality</small><div class="value" id="quality">Loading...</div></div>
+   <div class="card"><small>Mapped fields</small><div class="value" id="mapped">Loading...</div></div>
   </section>
   <section class="panel">
    <h2>Financial Performance</h2>
