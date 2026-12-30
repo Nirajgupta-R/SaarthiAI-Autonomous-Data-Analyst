@@ -881,6 +881,19 @@ h1 { margin:0; font-size:27px; }
 .card,.panel { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:21px; }
 .card small { color:var(--muted); }
 .value { font-size:29px; font-weight:750; margin-top:12px; }
+
+/* Financial KPI card overflow fix */
+.cards .card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.cards .value {
+    font-size: clamp(16px, 1.65vw, 23px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    letter-spacing: -0.45px;
+}
 .panel { margin-bottom:20px; overflow:auto; }
 .panel h2 { font-size:17px; margin:0 0 17px; }
 table { border-collapse:collapse; width:100%; font-size:13px; }
