@@ -1,0 +1,15 @@
+﻿fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+scipy
+statsmodels
+chardet
+openpyxl
+pdfplumber
+python-multipart
+reportlab
+requests
+PyJWT
+pymongo
