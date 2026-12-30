@@ -2,6 +2,7 @@
 uvicorn[standard]
 pandas
 numpy
+matplotlib
 scikit-learn
 scipy
 statsmodels
