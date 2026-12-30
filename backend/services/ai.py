@@ -4,7 +4,11 @@ import math
 import os
 import re
 
-from emergentintegrations.llm.chat import LlmChat, UserMessage
+try:
+    from emergentintegrations.llm.chat import LlmChat, UserMessage
+except ImportError:
+    LlmChat = None
+    UserMessage = None
 
 from lib.db import db
 from services.agents import TOOLS
@@ -28,7 +32,9 @@ STRICT RULES:
 Format in concise markdown with these sections: **Answer** (1-2 sentences), **Key numbers** (bullets), **Explanation**, **Limitations**, **Recommended next step**."""
 
 
-def _chat(session: str, system: str) -> LlmChat:
+def _chat(session: str, system: str):
+    if LlmChat is None or UserMessage is None:
+        raise RuntimeError("Optional LLM integration is not installed.")
     return LlmChat(api_key=os.environ["EMERGENT_LLM_KEY"], session_id=session, system_message=system).with_model(*MODEL).with_params(max_tokens=1400, temperature=0.2)
 
 
